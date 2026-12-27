@@ -14,9 +14,8 @@ Algunos de mis mejores trabajos, publicados y funcionando:
 
 - **[BuboLabs](https://bubolabs.dev)** — sitio oficial de mi estudio: servicios, precios, casos y contacto para negocios en Latinoamérica.
 - **[Turísticos Becerros](https://turisticosbecerros.com)** — web de renta de autobuses en Guadalajara, con flota, servicios y cotización directa por WhatsApp.
-- **[Landing que convierte](https://landing.bubolabs.dev)** — página de captación para una consultoría digital, enfocada en convertir visitas en contactos.
-- **[Panel de negocio](https://panel.bubolabs.dev)** — panel para gestionar un negocio de comida: pedidos, clientes y operación diaria en un solo lugar.
-- **[Sistema a la medida](https://sistema.bubolabs.dev)** — sistema web de gestión con pantallas de operación, control y seguimiento.
+- **[Elite Special Solutions](https://elitespecialsolutions.com)** — web corporativa que conecta empresas con talento de primer nivel en América Latina.
+- **[MDA Desarrollos Arquitectónicos](https://mdadesarrollos.com)** — web de arquitectura y construcción: diseño, obra, servicios y contacto.
 
 ## Servicios y precios desde
 
@@ -51,7 +50,7 @@ Web y sistema de gestión para una empresa de transporte turístico: [turisticos
 
 - [BuboLabs-Web](https://github.com/ericbcrril/BuboLabs-Web) — sitio oficial de BuboLabs en React: [bubolabs.dev](https://bubolabs.dev)
 - [Turisticos-Becerros-Web](https://github.com/ericbcrril/Turisticos-Becerros-Web) — web y sistema para Turísticos Becerros: [turisticosbecerros.com](https://turisticosbecerros.com)
-- Webs en vivo de landing, panel y sistema enlazadas arriba
+- [ESS-Web](https://github.com/ericbcrril/ESS-Web) — web de Elite Special Solutions: [elitespecialsolutions.com](https://elitespecialsolutions.com)
 
 ---
 
