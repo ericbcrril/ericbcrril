@@ -4,7 +4,7 @@
 
 Construyo productos digitales para negocios que necesitan vender, organizarse y atender mejor a sus clientes: desde una landing que convierte hasta sistemas internos a la medida. Trabajo desde México para clientes en toda Latinoamérica, con precios claros desde el inicio y sin sorpresas.
 
-**[bubolabs.dev](https://bubolabs.dev)** · **[contacto@bubolabs.dev](mailto:contacto@bubolabs.dev)** · **[WhatsApp](https://wa.me/5217291073254)** · **[LinkedIn](https://www.linkedin.com/in/eric-becerril-8aab7a28a)**
+**[bubolabs.dev](https://bubolabs.dev)** · **[contacto@bubolabs.dev](mailto:contacto@bubolabs.dev)** · **[WhatsApp +52 33 3626 5402](https://wa.me/523336265402)** · **[LinkedIn](https://www.linkedin.com/in/eric-becerril-8aab7a28a)**
 
 ---
 
@@ -16,6 +16,19 @@ Algunos de mis mejores trabajos, publicados y funcionando:
 - **[Turísticos Becerros](https://turisticosbecerros.com)** — web de renta de autobuses en Guadalajara, con flota, servicios y cotización directa por WhatsApp.
 - **[Elite Special Solutions](https://elitespecialsolutions.com)** — web corporativa que conecta empresas con talento de primer nivel en América Latina.
 - **[MDA Desarrollos Arquitectónicos](https://mdadesarrollos.com)** — web de arquitectura y construcción: diseño, obra, servicios y contacto.
+
+## Servicios y precios desde
+
+| Servicio | Desde | Para qué sirve |
+| --- | ---: | --- |
+| [Landing page](https://bubolabs.dev/servicios/landing-page) | **$99 USD** | Una página clara para captar clientes y recibir contactos por WhatsApp. |
+| [Catálogo y pedidos](https://bubolabs.dev/servicios/catalogo-pedidos) | **$149 USD** | Catálogo en línea con pedidos por WhatsApp, sin comisiones por venta. |
+| [Tienda en línea](https://bubolabs.dev/servicios/tienda-en-linea) | **$299 USD** | Vende con pagos en línea y panel para gestionar productos y pedidos. |
+| [Panel de negocio](https://bubolabs.dev/servicios/panel-negocio) | **$399 USD** | Clientes, ventas, inventario y reportes en un solo lugar. |
+| [Sistema a la medida](https://bubolabs.dev/servicios/sistema-medida) | **$699 USD** | Software web, móvil o de escritorio hecho para tu operación. |
+| [Chatbot con IA](https://bubolabs.dev/servicios/chatbot-ia) | **$149 USD** | Respuestas automáticas para atender y captar clientes 24/7. |
+
+Precios de referencia en USD; el alcance final se cotiza sin compromiso en [bubolabs.dev/contacto](https://bubolabs.dev/contacto).
 
 ## Caso real: Turísticos Becerros
 
@@ -47,7 +60,7 @@ Web y sistema de gestión para una empresa de transporte turístico: [turisticos
 
 - Web: [bubolabs.dev](https://bubolabs.dev)
 - Correo: [contacto@bubolabs.dev](mailto:contacto@bubolabs.dev)
-- WhatsApp: [escríbeme aquí](https://wa.me/5217291073254)
+- WhatsApp: [+52 33 3626 5402](https://wa.me/523336265402)
 - Formulario: [bubolabs.dev/contacto](https://bubolabs.dev/contacto)
 
 Cotización sin compromiso para negocios en México y Latinoamérica.
