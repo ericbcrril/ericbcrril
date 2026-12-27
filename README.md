@@ -36,7 +36,7 @@ Demos ficticias para ver el tipo de producto antes de contratar:
 Sistema de gestión para una empresa de transporte turístico: reservas, viajes, unidades, conductores y control operativo en una sola plataforma.
 
 - [Ver el caso en BuboLabs](https://bubolabs.dev/casos/turisticos-becerros)
-- [Repositorio Turisticos](https://github.com/ericbcrril/Turisticos)
+- [Repositorio Turisticos-Becerros-Web](https://github.com/ericbcrril/Turisticos-Becerros-Web)
 
 ## Stack
 
@@ -49,7 +49,7 @@ Sistema de gestión para una empresa de transporte turístico: reservas, viajes,
 ## Proyectos destacados
 
 - [BuboLabs-Web](https://github.com/ericbcrril/BuboLabs-Web) — sitio oficial de BuboLabs en React: [bubolabs.dev](https://bubolabs.dev)
-- [Turisticos](https://github.com/ericbcrril/Turisticos) — sistema para Turísticos Becerros
+- [Turisticos-Becerros-Web](https://github.com/ericbcrril/Turisticos-Becerros-Web) — sitio y sistema para Turísticos Becerros
 - Demos públicas de landing, tienda, panel, sistema y barbería fijadas en este perfil
 
 ---
