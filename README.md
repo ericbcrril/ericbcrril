@@ -6,7 +6,6 @@ Construyo productos digitales para negocios que necesitan vender, organizarse y 
 
 **[bubolabs.dev](https://bubolabs.dev)** · **[contacto@bubolabs.dev](mailto:contacto@bubolabs.dev)** · **[WhatsApp](https://wa.me/5217291073254)** · **[LinkedIn](https://www.linkedin.com/in/eric-becerril-8aab7a28a)**
 
----
 
 ## Demos en vivo
 
